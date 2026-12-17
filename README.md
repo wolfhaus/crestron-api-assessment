@@ -1,4 +1,9 @@
-# Crestron CresNext API support assessment
+# Crestron API
+
+- [CresNext API Assessment](#cresnext-api-assessment) covers read-only HTTPS behavior on the CP4N and TS-1070.
+- [SSH CLI Reference](ssh-cli/README.md) covers the device console over SSH, starting with 4-Series command discovery.
+
+## CresNext API Assessment
 
 This package contains the [findings](FINDINGS.md), an [independent review brief](INDEPENDENT_REVIEW_BRIEF.md), the [evidence CSVs](evidence/), and the [assessment scripts](scripts/). The evidence copies redact configured hostnames. They contain no session cookies, passwords, certificate entry keys, or full response bodies.
 
