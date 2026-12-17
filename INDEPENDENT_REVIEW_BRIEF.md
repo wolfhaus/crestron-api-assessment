@@ -1,0 +1,15 @@
+# Independent review of CP4N CresNext behavior
+
+We are evaluating the authenticated HTTPS API for a device-management integration. We are looking for an independent, read-only reproduction on a CP4N running firmware `2.8006.00323` and PUF `2.8006.00323.01`. A second firmware version can establish whether the behavior varies by release. The public 4-Series SDK reference identifies firmware `2.8003.00056.01` as its baseline. [Crestron 4-Series API reference](https://sdkcon78221.crestron.com/sdk/4-Series-API/Content/Topics/API-Reference.htm)
+
+## Requested checks
+
+1. **Control request.** Authenticate using the documented session workflow, then request `GET /Device/DeviceInfo/Model` and `GET /Device/DeviceInfo/DeviceVersion`. Confirm the reported model, firmware, and account role used. [Crestron authentication guide](https://sdkcon78221.crestron.com/sdk/4-Series-API/Content/Topics/Authentication.htm)
+2. **Case-sensitive path.** Compare `GET /Device/CertificateStore/WebSocket` and `GET /Device/CertificateStore/Websocket`. Repeat both spellings with `/MaxEntries`, `/IsCsrSupported`, and `/Certificates`. Our CP4N returned HTTP 200 for both spellings and supplied the fields under `Websocket`. The SDK property table uses `WebSocket`. [Crestron CertificateStore reference](https://sdkcon78221.crestron.com/sdk/4-Series-API/Content/Topics/Objects/CertificateStore.htm)
+3. **Collection versus direct field.** Read `GET /Device/CertificateStore/Root/Certificates` and the equivalent `Intermediate` collection. Use a real entry key from each collection in an individual certificate-name GET. Our collection reads supplied names and other metadata. Representative direct name reads omitted the field with both encoded and literal colons in the key. Please verify the documented addressing convention and whether the collection is the supported way to read those fields.
+4. **Missing fields.** Compare direct and parent-object GETs for `/Device/SystemClock/TimeZoneString` and `/Device/Security/Ssl/Verification`. Our controller returned HTTP 200 without either requested field. Check whether each field depends on firmware, model, account role, or provisioning, or has a supported alternate path.
+5. **Indexed paths.** Use `/Device/SnmpConfiguration/Managers/x/CommunityOrUserName` as an example. Verify how a caller should discover `x` and how an empty or unavailable collection is reported. Use existing lab entries where available. Record whether the case could be exercised.
+
+## Requested result
+
+Return a short table with test case, firmware, role, request path, HTTP status, whether the expected JSON field appeared, and conclusion. Identify reproducible differences from the documentation and any prerequisite or supported alternative. Use a separate HTTP client or implementation so the reproduction does not depend on our parser. Please redact hostnames, identifiers, certificate entry keys, and all session or authentication material from the report. An isolated reviewer-owned CP4N is sufficient.

@@ -1,0 +1,884 @@
+utc,device,method,path,http_status,value,note
+2026-12-17T10:32:21+00:00,CP4N,GET,/userlogin.html,200,,Login page
+2026-12-17T10:32:21+00:00,CP4N,POST,/userlogin.html,200,,Login
+2026-12-17T10:32:21+00:00,CP4N,GET,/Device/DeviceInfo/Model,200,CP4N,
+2026-12-17T10:32:21+00:00,CP4N,GET,/Device/DeviceInfo/DeviceVersion,200,2.8006.00110,
+2026-12-17T10:32:21+00:00,CP4N,GET,/Device/DeviceInfo/PufVersion,200,2.8006.00110.01,
+2026-12-17T10:32:21+00:00,CP4N,GET,/Device/DeviceInfo/RebootReason,200,poweron,
+2026-12-17T10:32:21+00:00,CP4N,GET,/Device/Ethernet/HostName,200,[redacted],
+2026-12-17T10:32:21+00:00,CP4N,GET,/logout,301,,Logout
+2026-12-17T10:34:38+00:00,CP4N,,,,,Login page: URLError
+2026-12-17T10:47:21+00:00,CP4N,GET,/userlogin.html,200,,Login page
+2026-12-17T10:47:21+00:00,CP4N,POST,/userlogin.html,200,,Login
+2026-12-17T10:47:21+00:00,CP4N,GET,/Device/DeviceInfo/Model,200,CP4N,
+2026-12-17T10:47:21+00:00,CP4N,GET,/Device/DeviceInfo/DeviceVersion,200,2.8006.00323,
+2026-12-17T10:47:21+00:00,CP4N,GET,/Device/DeviceInfo/PufVersion,200,2.8006.00323.01,
+2026-12-17T10:47:21+00:00,CP4N,GET,/Device/DeviceInfo/RebootReason,200,poweron,
+2026-12-17T10:47:21+00:00,CP4N,GET,/Device/Ethernet/HostName,200,[redacted],
+2026-12-17T10:47:21+00:00,CP4N,GET,/logout,301,,Logout
+2026-12-17T10:52:19+00:00,CP4N,GET,/Device/AppleServices/AppleHomeKit/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:19+00:00,CP4N,GET,/Device/AppleServices/AppleHomeKit/SetupCode,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:19+00:00,CP4N,GET,/Device/AppleServices/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:19+00:00,CP4N,GET,/Device/AutoUpdateMaster/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:19+00:00,CP4N,GET,/Device/AutoUpdateMaster/IsCustomUrlEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:20+00:00,CP4N,GET,/Device/AutoUpdateMaster/ManifestPath,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:20+00:00,CP4N,GET,/Device/AutoUpdateMaster/InternalManifestPath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:20+00:00,CP4N,GET,/Device/AutoUpdateMaster/PluginCatalogPath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:20+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateSchedule/DayOfWeek,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:20+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateSchedule/TimeOfDay,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:20+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateSchedule/CheckInterval,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:21+00:00,CP4N,GET,/Device/AutoUpdateMaster/ServerCredentials/Username,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:21+00:00,CP4N,GET,/Device/AutoUpdateMaster/DeviceCredentials/Username,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:21+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/ManifestUrlReference,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:21+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/AutoUpdateState,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:21+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/AutoUpdateStateId,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:21+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/LastManifestDownload,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:22+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/LastManifestCheck,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:22+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/ManifestCheckStatus,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:22+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/LastError,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:22+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/NumberOfCompletedDevices,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:22+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/NumberOfUpToDateDevices,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:22+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/NumberOfDevicesWithFailedTransfers,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DeviceModel,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/FileType,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/UpdateAction,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/FileName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/FileHash,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/EstimatedActionDuration,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DownloadedTime,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/AppliedTime,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/CompletedTime,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/Result,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DestinationId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DetailedStatusList/x/ErrorCode,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DetailedStatusList/x/ErrorText,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/PreviousVersion,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/CurrentVersion,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/AutoUpdateMaster/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/CertificateStore/StoresSupportedOptions,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/CertificateStore/StoresSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/CertificateStore/Root,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:23+00:00,CP4N,GET,/Device/CertificateStore/Root/UploadedFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:24+00:00,CP4N,GET,/Device/CertificateStore/Root/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:24+00:00,CP4N,GET,/Device/CertificateStore/Root/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:24+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:24+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:24+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Uuid,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:25+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/StartDate,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:25+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Expiration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:25+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsSipInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:25+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsIeee8021xInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:25+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsStreamInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:25+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsWebsocketInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:26+00:00,CP4N,GET,/Device/CertificateStore/Intermediate,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:26+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/UploadedFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:26+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:26+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:26+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:27+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Name,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:27+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Uuid,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:27+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/StartDate,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:27+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Expiration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:27+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsSipInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:27+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsIeee8021xInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:27+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsStreamInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsWebsocketInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/User,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/User/UploadedFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/User/MaxEntries,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:28+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/UploadedFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/IsCsrAvailable,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:29+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:30+00:00,CP4N,GET,/Device/CertificateStore/Machine/CsrGeneration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:30+00:00,CP4N,GET,/Device/CertificateStore/WebServer,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:30+00:00,CP4N,GET,/Device/CertificateStore/WebServer/UploadedFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:30+00:00,CP4N,GET,/Device/CertificateStore/WebServer/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:30+00:00,CP4N,GET,/Device/CertificateStore/WebServer/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:30+00:00,CP4N,GET,/Device/CertificateStore/WebServer/IsCsrAvailable,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/WebServer/CsrGeneration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/Sip,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/Sip/UploadedFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:31+00:00,CP4N,GET,/Device/CertificateStore/Sip/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Sip/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Sip/IsCsrAvailable,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Sip/CsrGeneration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Stream,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:32+00:00,CP4N,GET,/Device/CertificateStore/Stream/UploadedFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/Stream/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/Stream/CsrGeneration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/WebSocket,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:33+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/UploadedFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/MaxEntries,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/IsCsrSupported,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/IsCsrAvailable,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/CsrGeneration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:34+00:00,CP4N,GET,/Device/CertificateStore/Oscp/IsSupported,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:35+00:00,CP4N,GET,/Device/CertificateStore/Oscp/State,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:35+00:00,CP4N,GET,/Device/CertificateStore/Oscp/Nonces,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:35+00:00,CP4N,GET,/Device/CertificateStore/Oscp/TimeoutSeconds,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:35+00:00,CP4N,GET,/Device/CertificateStore/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:35+00:00,CP4N,GET,/Device/CloudSettings/XioCloud/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:35+00:00,CP4N,GET,/Device/CloudSettings/XioCloud/IsXioCloudClaimed,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:36+00:00,CP4N,GET,/Device/CloudSettings/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:36+00:00,CP4N,GET,/Device/CommunicationConfigurations/Ports/CipPort,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:36+00:00,CP4N,GET,/Device/CommunicationConfigurations/Ports/SecureCipPort,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:36+00:00,CP4N,GET,/Device/CommunicationConfigurations/Ports/SshPort,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:36+00:00,CP4N,GET,/Device/CommunicationConfigurations/Ports/WebPort,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:36+00:00,CP4N,GET,/Device/CommunicationConfigurations/Ports/SecureWebPort,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:37+00:00,CP4N,GET,/Device/CommunicationConfigurations/IsSshEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:37+00:00,CP4N,GET,/Device/CommunicationConfigurations/IsWebServerEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:37+00:00,CP4N,GET,/Device/CommunicationConfigurations/VCServerAddress,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:37+00:00,CP4N,GET,/Device/CommunicationConfigurations/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:37+00:00,CP4N,GET,/Device/DeviceCapabilities/IsConfigFileUploadSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:37+00:00,CP4N,GET,/Device/DeviceCapabilities/IsLogFileUploadSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:37+00:00,CP4N,GET,/Device/DeviceCapabilities/PortConfig/PortConfig,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:38+00:00,CP4N,GET,/Device/DeviceCapabilities/PortConfig/NumberOfDmInputs,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:38+00:00,CP4N,GET,/Device/DeviceCapabilities/PortConfig/NumberOfEthernetAdapters,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:38+00:00,CP4N,GET,/Device/DeviceCapabilities/PortConfig/NumberOfHdmiInputs,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:38+00:00,CP4N,GET,/Device/DeviceCapabilities/PortConfig/NumberOfHdmiOutputs,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:38+00:00,CP4N,GET,/Device/DeviceCapabilities/IsAncillaryDeviceFeatureSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:39+00:00,CP4N,GET,/Device/DeviceCapabilities/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:39+00:00,CP4N,GET,/Device/DeviceInfo/Model,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:39+00:00,CP4N,GET,/Device/DeviceInfo/Category,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:39+00:00,CP4N,GET,/Device/DeviceInfo/Manufacturer,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:39+00:00,CP4N,GET,/Device/DeviceInfo/DeviceId,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:39+00:00,CP4N,GET,/Device/DeviceInfo/SerialNumber,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:40+00:00,CP4N,GET,/Device/DeviceInfo/Name,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:40+00:00,CP4N,GET,/Device/DeviceInfo/DeviceVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:40+00:00,CP4N,GET,/Device/DeviceInfo/PufVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:40+00:00,CP4N,GET,/Device/DeviceInfo/BuildDate,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:40+00:00,CP4N,GET,/Device/DeviceInfo/DeviceKey,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:40+00:00,CP4N,GET,/Device/DeviceInfo/MacAddress,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:40+00:00,CP4N,GET,/Device/DeviceInfo/RebootReason,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:41+00:00,CP4N,GET,/Device/DeviceInfo/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:41+00:00,CP4N,GET,/Device/DeviceOperations/UpgradeStatus,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:41+00:00,CP4N,GET,/Device/DeviceOperations/ProgressPercentage,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:41+00:00,CP4N,GET,/Device/DeviceOperations/SystemUpgrade/TotalWaitingTime,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:41+00:00,CP4N,GET,/Device/DeviceOperations/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:41+00:00,CP4N,GET,/Device/Ethernet/HostName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:42+00:00,CP4N,GET,/Device/Ethernet/DomainName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:42+00:00,CP4N,GET,/Device/Ethernet/IsSshEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:42+00:00,CP4N,GET,/Device/Ethernet/IgmpVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:42+00:00,CP4N,GET,/Device/Ethernet/Adapters,200,,Catalog audit: Field returned (list)
+2026-12-17T10:52:42+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Type,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Name,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/InternalName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/MacAddress,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/PortAssignments/x/Name,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/PortAssignments/x/IsEnabled,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/PortAssignments/x/PortNumbers,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/AddressSchema,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IsAdapterEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:43+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/LinkStatus,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:44+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/Addresses,200,,Catalog audit: Field returned (list)
+2026-12-17T10:52:44+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/Addresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:44+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/Addresses/x/SubnetMask,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:44+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/StaticAddresses,200,,Catalog audit: Field returned (list)
+2026-12-17T10:52:44+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/StaticAddresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:45+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/StaticAddresses/x/SubnetMask,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:45+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/StaticDefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:45+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/DefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:45+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/DnsServers,200,,Catalog audit: Field returned (list)
+2026-12-17T10:52:45+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/StaticDns,200,,Catalog audit: Field returned (list)
+2026-12-17T10:52:45+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/IPv4/IsDhcpEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:46+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Vlan,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:46+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Vlan/IsVlanDhcpEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:46+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Vlan/IsStaticVlanEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:46+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Vlan/VlanTag,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:46+00:00,CP4N,GET,/Device/Ethernet/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:46+00:00,CP4N,GET,/Device/EthernetSwitch/Bridge/Enable,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Bridge/IgmpSnooping,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Bridge/Name,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Name,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/AdminState,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/OperationState,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Carrier,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/PortType,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/AutoNeg,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Speed,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Duplex,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/IgmpSnooping,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/ExternalPort,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Master,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/PortName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/ControlSubnet,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/RateControlState,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/IngressRate/Rate,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/IngressRate/Action,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/IngressRate/Misc,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/EgressRate/Rate,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/EgressRate/Action,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/EgressRate/Misc,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/IPv4Multicast/M/x/SourceAddress,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/IPv4Multicast/M/x/Version,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/IPv6Multicast/MLDSnooping,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/IPv6Multicast/M/x/SourceAddress,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/IPv6Multicast/M/x/Version,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/IsolateNetwork,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:47+00:00,CP4N,GET,/Device/EthernetSwitch/EnableNetworkLoopDetection,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:48+00:00,CP4N,GET,/Device/EthernetSwitch/NetworkLoopDetected,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:48+00:00,CP4N,GET,/Device/EthernetSwitch/ApiListenPort,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:48+00:00,CP4N,GET,/Device/EthernetSwitch/Version,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:48+00:00,CP4N,GET,/Device/FeatureConfig/Avf/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:48+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/IsAutoUpdateEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:48+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/AutoUpdateManifestUrl,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:49+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/AutoUpdateSchedule/DayOfWeek,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:49+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/AutoUpdateSchedule/TimeOfDay,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:49+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/AutoUpdateSchedule/PollInterval,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:49+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/IsAvfUpdateAvailable,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:49+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/AvfReleaseNotesUrl,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:49+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/AvfAutoUpdateStatus,200,,Catalog audit: Field returned (int)
+2026-12-17T10:52:50+00:00,CP4N,GET,/Device/FeatureConfig/ManagingDeviceMode,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:50+00:00,CP4N,GET,/Device/FeatureConfig/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:50+00:00,CP4N,GET,/Device/FilePaths/Infrared/Port1,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:50+00:00,CP4N,GET,/Device/FilePaths/Infrared/Port2,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:50+00:00,CP4N,GET,/Device/FilePaths/Edid/Input0,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:50+00:00,CP4N,GET,/Device/FilePaths/Edid/Input1,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:51+00:00,CP4N,GET,/Device/FilePaths/Certificate/Root,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:51+00:00,CP4N,GET,/Device/FilePaths/Certificate/Intermediate,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:51+00:00,CP4N,GET,/Device/FilePaths/Certificate/Machine,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:51+00:00,CP4N,GET,/Device/FilePaths/Certificate/Webserver,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:51+00:00,CP4N,GET,/Device/FilePaths/DeviceConfig/LoadConfigFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:51+00:00,CP4N,GET,/Device/FilePath/CcdDriver/DriverFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:52+00:00,CP4N,GET,/Device/FilePaths/Firmware/FirmwareFile,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:52+00:00,CP4N,GET,/Device/FilePath/ImageMgmnt/LocalImage,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:52+00:00,CP4N,GET,/Device/FilePath/Icon/Local,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:52+00:00,CP4N,GET,/Device/FilePath/Configuration/ConfigurationFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:52+00:00,CP4N,GET,/Device/FilePath/Configuration/TemplateFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:52+00:00,CP4N,GET,/Device/FilePath/Configuration/MappingFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:53+00:00,CP4N,GET,/Device/FilePath/Configuration/SettingsFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:53+00:00,CP4N,GET,/Device/FilePath/Configuration/LogicFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:53+00:00,CP4N,GET,/Device/FilePaths/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:53+00:00,CP4N,GET,/Device/Ieee8021x/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:53+00:00,CP4N,GET,/Device/Ieee8021x/AuthenticationMethod,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:53+00:00,CP4N,GET,/Device/Ieee8021x/Domain,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:54+00:00,CP4N,GET,/Device/Ieee8021x/IsServerValidationEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:54+00:00,CP4N,GET,/Device/Ieee8021x/MachineCertificateName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:54+00:00,CP4N,GET,/Device/Ieee8021x/UserName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:54+00:00,CP4N,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:54+00:00,CP4N,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Name,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:54+00:00,CP4N,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Trusted,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:55+00:00,CP4N,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Uuid,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:55+00:00,CP4N,GET,/Device/Ieee8021x/Oscp/IsSupported,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:55+00:00,CP4N,GET,/Device/Ieee8021x/Oscp/State,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:55+00:00,CP4N,GET,/Device/Ieee8021x/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:55+00:00,CP4N,GET,/Device/IpTable/MaxEntries,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:55+00:00,CP4N,GET,/Device/IpTable/EncyrptConnection,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Username,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/IsReadOnly,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/EntriesCurrentKey,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/IpId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Address,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Type,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/DeviceId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Port,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/ConnectionType,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/ProgramInstanceId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Model,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Description,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Status,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:52:56+00:00,CP4N,GET,/Device/IpTable/ControlSystemMasterIpTable/IpId,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:57+00:00,CP4N,GET,/Device/IpTable/ControlSystemMasterIpTable/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:57+00:00,CP4N,GET,/Device/IpTable/ControlSystemMasterIpTable/SlaveModeStatus,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:57+00:00,CP4N,GET,/Device/IpTable/ControlSystemMasterIpTable/IsSlaveModeActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:57+00:00,CP4N,GET,/Device/IpTable/ControlSystemMasterIpTable/InSlaveMode,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:57+00:00,CP4N,GET,/Device/IpTable/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:57+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses,200,,Catalog audit: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/<LicenseId>,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Info,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Key,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/ModuleId,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Name,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/VendorId,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Count,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Status,,,Catalog audit: Template unresolved; collection read: Field returned (list)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/LicenseRegistry/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/NetworkAdapters/IsIcmpPingEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/NetworkAdapters/IsTcpKeepAliveEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/NetworkAdapters/HostName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/NetworkAdapters/IgmpVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:58+00:00,CP4N,GET,/Device/NetworkAdapters/AddressSchema,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:59+00:00,CP4N,GET,/Device/NetworkAdapters/IPv6/IsSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:59+00:00,CP4N,GET,/Device/NetworkAdapters/IPv6/IsIcmpPingEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:52:59+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:52:59+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/DomainName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:52:59+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IsAdapterReadOnly,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:00+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/Name,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:00+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/MacAddress,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:00+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/AddressSchema,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:00+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IsAdapterEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:00+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IsAutoNegotiationEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:00+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/AutoNegotiation,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:01+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IsActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:01+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/LinkStatus,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:01+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/Addresses,200,,Catalog audit: Field returned (list)
+2026-12-17T10:53:01+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/Addresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:01+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/Addresses/x/SubnetMask,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:01+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/StaticAddresses,200,,Catalog audit: Field returned (list)
+2026-12-17T10:53:02+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/StaticAddresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:02+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/StaticAddresses/x/SubnetMask,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:02+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/StaticDefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:02+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/DefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:02+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/IsDhcpEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:02+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/Addresses/x/Address,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:02+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/StaticAddresses/x/Address,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:03+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/StaticDefaultGateway,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:03+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/DefaultGateway,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:03+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/IsDhcpEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:03+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/Vlan/IsVlanDhcpEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:03+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/Vlan/IsStaticVlanEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:03+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/Vlan/VlanTag,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:04+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/IPv4/DnsServers,200,,Catalog audit: Field returned (list)
+2026-12-17T10:53:04+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/IPv4/StaticDns,200,,Catalog audit: Field returned (list)
+2026-12-17T10:53:04+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/DnsServers,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:04+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/DnsServers/Serverx/Address,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:04+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/DnsServers/Serverx/IsStatic,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:04+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/DnsServers/Serverx/IsPrimary,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/StaticDns,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/StaticDns/Serverx/Address,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/NetworkAdapters/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/PoePower/Ports/x/PortName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/PoePower/Ports/x/IsPoeActive,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/PoePower/Ports/x/IsPoePlus,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/PoePower/Ports/x/ActualPowerInmw,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/PoePower/Ports/x/RequestedPowerInmw,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/PoePower/Ports/x/AllocatedPowerInmv,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/PoePower/Ports/x/EthernetSwitchPath,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/PoePower/Version,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/ProgramLibraryId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/FriendlyName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/Notes,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/Tags,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/AppFile,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/MobilityFile,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/WebxPanelFile,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/ProjectFile,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:05+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/HtmlFile,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:06+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramInstanceId,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:06+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Slot,200,,Catalog audit: Field returned (int)
+2026-12-17T10:53:06+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/DownloadStatus,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:06+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/FriendlyName,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:06+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/SystemName,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:06+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ProgramFileName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:07+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/SourceFilePath,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:07+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/UploadedProgram,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:07+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ProgramFileHash,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:07+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/CompiledOn,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:07+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/LastStarted,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:07+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/Programmer,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:07+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/CompilerVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:08+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/SymbolLibraryVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:08+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/IoLibraryVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:08+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/IopVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:08+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ConfigurationVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:08+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/CrestronDatabaseVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:08+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ProgrammingEnvironment,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:09+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/TargetDevice,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:09+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/Include4Version,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:09+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/MinimumFirmwareVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:09+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ProgramTool,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:09+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/DesignToolId,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:09+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ProgramToolId,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ArchiveName,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/PlugInVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/SupportsProgrammaticIntegration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/IsReadOnly,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/MaxEntries,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/IpId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Address,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Type,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/DeviceId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Port,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/ConnectionType,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/ProgramInstanceId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Model,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Description,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:10+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Status,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:11+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/WorkingDirectory,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:11+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Status,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:11+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/RegistrationStatus,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:11+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/DoNotCopyIpTable,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:11+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Name,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:11+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Notes,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:12+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramLibraryId,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:12+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Level,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:12+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Location,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:12+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/TimeZone,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:12+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Longitude,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:12+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Latitude,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ConfigurationLink,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/AddressSetsLocation,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/XpanelUrl,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/DeviceIpId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/MacAddress,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/ProgramInstanceId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Description,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Hostname,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Status,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/SupportAssociation,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Name,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Make,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Model,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/ProgramIpId,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramsRunningCount,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramsRegisteredCount,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:13+00:00,CP4N,GET,/Device/Programs/ProgramsLicensedCount,200,,Catalog audit: Field returned (int)
+2026-12-17T10:53:14+00:00,CP4N,GET,/Device/Programs/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:14+00:00,CP4N,GET,/Device/Router/AdapterId,200,,Catalog audit: Field returned (int)
+2026-12-17T10:53:14+00:00,CP4N,GET,/Device/Router/AutomaticMode,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:14+00:00,CP4N,GET,/Device/Router/RouterPrefix,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:14+00:00,CP4N,GET,/Device/Router/RouterOnlineDelay,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:14+00:00,CP4N,GET,/Device/Router/IsIsolationModeEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:15+00:00,CP4N,GET,/Device/Router/PortMap/x/PortMapId,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:15+00:00,CP4N,GET,/Device/Router/PortMap/x/ExternalPort,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:15+00:00,CP4N,GET,/Device/Router/PortMap/x/InternalPort,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:15+00:00,CP4N,GET,/Device/Router/PortMap/x/Destination,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:15+00:00,CP4N,GET,/Device/Router/PortMap/x/Protocol,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:16+00:00,CP4N,GET,/Device/Router/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:16+00:00,CP4N,GET,/Device/Security/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:16+00:00,CP4N,GET,/Device/Security/IsCsrAvailable,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:16+00:00,CP4N,GET,/Device/Security/CsrMatchesCert,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:16+00:00,CP4N,GET,/Device/Security/Ssl/Mode,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:16+00:00,CP4N,GET,/Device/Security/Ssl/Verification,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:16+00:00,CP4N,GET,/Device/Security/Ssl/Tls,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:17+00:00,CP4N,GET,/Device/Security/Ssl/ModeSupportedOptions,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:17+00:00,CP4N,GET,/Device/Security/Ssl/ModeSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:17+00:00,CP4N,GET,/Device/Security/Ssl/TlsSupportedOptions,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:17+00:00,CP4N,GET,/Device/Security/Ssl/TlsSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:17+00:00,CP4N,GET,/Device/Security/Ssl/CertificatesSupportedOption,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:17+00:00,CP4N,GET,/Device/Security/Ssl/CertificatesSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:18+00:00,CP4N,GET,/Device/Security/VerificationOptions/Client/TrustServerCertificate,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:18+00:00,CP4N,GET,/Device/Security/VerificationOptions/Client/HostNameMatchesUrl,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:18+00:00,CP4N,GET,/Device/Security/VerificationOptions/Client/ServerAuthenticationEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:18+00:00,CP4N,GET,/Device/Security/VerificationOptions/ServerCertificate/ServerAuthenticationEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:18+00:00,CP4N,GET,/Device/Security/VerificationOptions/TrustedCertificate/CASigned,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:18+00:00,CP4N,GET,/Device/Security/VerificationOptions/TrustedCertificate/TrustedAuthoritySigned,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:19+00:00,CP4N,GET,/Device/Security/Gateway/Mode,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:19+00:00,CP4N,GET,/Device/Security/Gateway/ModeSupportedOptions,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:19+00:00,CP4N,GET,/Device/Security/Gateway/ModeSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:19+00:00,CP4N,GET,/Device/Security/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:19+00:00,CP4N,GET,/Device/AppleServices/FlashPolicyConfiguration/IsEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:19+00:00,CP4N,GET,/Device/AppleServices/FlashPolicyConfiguration/IsSecureEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/AppleServices/FlashPolicyConfiguration/Domain,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/AppleServices/FlashPolicyConfiguration/Ports,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/IsTrapSupportEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/IsAllowAllManagersEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/CommunityOrUserName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/SnmpVersion,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/IsWriteAllowed,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/SnmpAuthProtocol,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/SecurityPassword,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/SnmpPrivacyProtocol,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/PrivacyPassword,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/Address,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/ManagerName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/IsValid,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/ErrorDescription,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:20+00:00,CP4N,GET,/Device/SnmpConfiguration/SnmpAuthProtocolsOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:21+00:00,CP4N,GET,/Device/SnmpConfiguration/SnmpAuthProtocolsOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:21+00:00,CP4N,GET,/Device/SnmpConfiguration/SnmpPrivacyProtocolsOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:21+00:00,CP4N,GET,/Device/SnmpConfiguration/SnmpPrivacyProtocolsOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:21+00:00,CP4N,GET,/Device/SnmpConfiguration/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:22+00:00,CP4N,GET,/Device/SystemClock/Ntp/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:24+00:00,CP4N,GET,/Device/SystemClock/Ntp/ServersCurrentKeyList,200,,Catalog audit: Field returned (list)
+2026-12-17T10:53:25+00:00,CP4N,GET,/Device/SystemClock/Ntp/Servers,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:53:27+00:00,CP4N,GET,/Device/SystemClock/Ntp/Servers/ServersEntry/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:28+00:00,CP4N,GET,/Device/SystemClock/Ntp/Servers/ServersEntry/Port,200,,Catalog audit: Field returned (int)
+2026-12-17T10:53:29+00:00,CP4N,GET,/Device/SystemClock/Ntp/Servers/ServersEntry/AuthMethod,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:30+00:00,CP4N,GET,/Device/SystemClock/Ntp/Servers/ServersEntry/AuthKeyId,200,,Catalog audit: Field returned (int)
+2026-12-17T10:53:32+00:00,CP4N,GET,/Device/SystemClock/CurrentTime,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:33+00:00,CP4N,GET,/Device/SystemClock/CurrentTimeWithOffset,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:34+00:00,CP4N,GET,/Device/SystemClock/DaylightSavingsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T10:53:35+00:00,CP4N,GET,/Device/SystemClock/TimeZone,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:36+00:00,CP4N,GET,/Device/SystemClock/TimeZoneOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:38+00:00,CP4N,GET,/Device/SystemClock/TimeZoneOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:39+00:00,CP4N,GET,/Device/SystemClock/TimeZoneString,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:40+00:00,CP4N,GET,/Device/SystemClock/SyncStatus,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:41+00:00,CP4N,GET,/Device/SystemClock/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:41+00:00,CP4N,GET,/Device/SystemVersions/Components,200,,Catalog audit: Field returned (list)
+2026-12-17T10:53:41+00:00,CP4N,GET,/Device/SystemVersions/Components/Name,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/SystemVersions/Components/Version,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/SystemVersions/Components/Category,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/SystemVersions/Components/SubComponents,200,,Catalog audit: Field returned (dict)
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/SystemVersions/LastInstalledPufVersion,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/SystemVersions/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/UiMobilityProjects/Projects/x/FileName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/UiMobilityProjects/Projects/x/InstalledOn,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/UiMobilityProjects/Projects/x/ProjectHashFile,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:42+00:00,CP4N,GET,/Device/UiMobilityProjects/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiUserProject/ProjectName,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiUserProject/CompiledOn,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiUserProject/InstalledOn,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiUserProject/ProjectHashFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiUserProject/Version,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiWebBrowserProjects/Projects/x/FileName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiWebBrowserProjects/Projects/x/InstalledOn,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiWebBrowserProjects/Projects/x/ProjectHashFile,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T10:53:43+00:00,CP4N,GET,/Device/UiWebBrowserProjects/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T10:58:12+00:00,CP4N,GET,/Device/AppleServices/AppleHomeKit/SetupCode,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:12+00:00,CP4N,GET,/Device/AutoUpdateMaster/InternalManifestPath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:12+00:00,CP4N,GET,/Device/AutoUpdateMaster/PluginCatalogPath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:12+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/ManifestUrlReference,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:13+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/AutoUpdateState,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:13+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/AutoUpdateStateId,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:13+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/LastManifestDownload,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:13+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/LastManifestCheck,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:13+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/ManifestCheckStatus,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:13+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/LastError,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:13+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/NumberOfCompletedDevices,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/NumberOfUpToDateDevices,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/NumberOfDevicesWithFailedTransfers,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DeviceModel,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/FileType,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/UpdateAction,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/FileName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/FileHash,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/EstimatedActionDuration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DownloadedTime,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/AppliedTime,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/CompletedTime,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/Result,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DestinationId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DetailedStatusList/x/ErrorCode,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/DetailedStatusList/x/ErrorText,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/PreviousVersion,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:14+00:00,CP4N,GET,/Device/AutoUpdateMaster/UpdateResults/ResultsList/x/CurrentVersion,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:15+00:00,CP4N,GET,/Device/CertificateStore/Root/UploadedFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:15+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:15+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Uuid,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:15+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/StartDate,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:15+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Expiration,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:16+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsSipInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:16+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsIeee8021xInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:16+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsStreamInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:16+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsWebsocketInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:16+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/UploadedFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:17+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Name,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:17+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Uuid,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:17+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/StartDate,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:17+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Expiration,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:17+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsSipInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:17+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsIeee8021xInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:17+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsStreamInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsWebsocketInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/User,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/User/UploadedFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/User/MaxEntries,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:18+00:00,CP4N,GET,/Device/CertificateStore/User/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:19+00:00,CP4N,GET,/Device/CertificateStore/Machine/UploadedFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:19+00:00,CP4N,GET,/Device/CertificateStore/Machine/IsCsrAvailable,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:19+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:19+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:19+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:19+00:00,CP4N,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:19+00:00,CP4N,GET,/Device/CertificateStore/Machine/CsrGeneration,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:19+00:00,CP4N,GET,/Device/CertificateStore/WebServer/UploadedFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/WebServer/IsCsrAvailable,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/WebServer/CsrGeneration,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/Sip/UploadedFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/Sip/IsCsrAvailable,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:20+00:00,CP4N,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:21+00:00,CP4N,GET,/Device/CertificateStore/Sip/CsrGeneration,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:21+00:00,CP4N,GET,/Device/CertificateStore/Stream/UploadedFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:21+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:21+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:21+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:21+00:00,CP4N,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:21+00:00,CP4N,GET,/Device/CertificateStore/Stream/CsrGeneration,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:21+00:00,CP4N,GET,/Device/CertificateStore/WebSocket,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/UploadedFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/MaxEntries,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/IsCsrSupported,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/IsCsrAvailable,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/CsrGeneration,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:23+00:00,CP4N,GET,/Device/CertificateStore/Oscp/IsSupported,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:23+00:00,CP4N,GET,/Device/CertificateStore/Oscp/State,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:23+00:00,CP4N,GET,/Device/CertificateStore/Oscp/Nonces,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:23+00:00,CP4N,GET,/Device/CertificateStore/Oscp/TimeoutSeconds,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:23+00:00,CP4N,GET,/Device/DeviceInfo/DeviceKey,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:24+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/PortAssignments/x/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:24+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/PortAssignments/x/IsEnabled,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:24+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/PortAssignments/x/PortNumbers,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:24+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Vlan,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:24+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Vlan/IsVlanDhcpEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:24+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Vlan/IsStaticVlanEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:24+00:00,CP4N,GET,/Device/Ethernet/Adapters/x/Vlan/VlanTag,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Bridge/Enable,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Bridge/IgmpSnooping,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Bridge/Name,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/AdminState,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/OperationState,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Carrier,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/PortType,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/AutoNeg,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Speed,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Duplex,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/IgmpSnooping,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/ExternalPort,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/Master,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/PortName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/ControlSubnet,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/RateControlState,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/IngressRate/Rate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/IngressRate/Action,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/IngressRate/Misc,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/EgressRate/Rate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/EgressRate/Action,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/Ports/x/RateControl/EgressRate/Misc,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/IPv4Multicast/M/x/SourceAddress,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:25+00:00,CP4N,GET,/Device/EthernetSwitch/IPv4Multicast/M/x/Version,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:26+00:00,CP4N,GET,/Device/EthernetSwitch/IPv6Multicast/MLDSnooping,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:26+00:00,CP4N,GET,/Device/EthernetSwitch/IPv6Multicast/M/x/SourceAddress,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:26+00:00,CP4N,GET,/Device/EthernetSwitch/IPv6Multicast/M/x/Version,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:26+00:00,CP4N,GET,/Device/EthernetSwitch/IsolateNetwork,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:26+00:00,CP4N,GET,/Device/EthernetSwitch/EnableNetworkLoopDetection,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:26+00:00,CP4N,GET,/Device/EthernetSwitch/NetworkLoopDetected,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:26+00:00,CP4N,GET,/Device/EthernetSwitch/ApiListenPort,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:27+00:00,CP4N,GET,/Device/EthernetSwitch/Version,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:27+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/AutoUpdateManifestUrl,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:27+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/IsAvfUpdateAvailable,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:27+00:00,CP4N,GET,/Device/FeatureConfig/Avf/AvfAutoUpdate/AvfReleaseNotesUrl,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:28+00:00,CP4N,GET,/Device/FeatureConfig/ManagingDeviceMode,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:28+00:00,CP4N,GET,/Device/FilePaths/Infrared/Port1,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:28+00:00,CP4N,GET,/Device/FilePaths/Infrared/Port2,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:28+00:00,CP4N,GET,/Device/FilePaths/Edid/Input0,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:29+00:00,CP4N,GET,/Device/FilePaths/Edid/Input1,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:29+00:00,CP4N,GET,/Device/FilePaths/DeviceConfig/LoadConfigFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:29+00:00,CP4N,GET,/Device/FilePath/CcdDriver/DriverFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:30+00:00,CP4N,GET,/Device/FilePath/ImageMgmnt/LocalImage,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:30+00:00,CP4N,GET,/Device/FilePath/Icon/Local,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:30+00:00,CP4N,GET,/Device/FilePath/Configuration/ConfigurationFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:30+00:00,CP4N,GET,/Device/FilePath/Configuration/TemplateFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:30+00:00,CP4N,GET,/Device/FilePath/Configuration/MappingFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:31+00:00,CP4N,GET,/Device/FilePath/Configuration/SettingsFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:31+00:00,CP4N,GET,/Device/FilePath/Configuration/LogicFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:31+00:00,CP4N,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Name,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:31+00:00,CP4N,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Trusted,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:31+00:00,CP4N,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Uuid,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:32+00:00,CP4N,GET,/Device/Ieee8021x/Oscp/IsSupported,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:32+00:00,CP4N,GET,/Device/Ieee8021x/Oscp/State,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:32+00:00,CP4N,GET,/Device/IpTable/MaxEntries,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:32+00:00,CP4N,GET,/Device/IpTable/EncyrptConnection,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/IsReadOnly,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/EntriesCurrentKey,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/IpId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Address,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Type,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/DeviceId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Port,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/ConnectionType,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/ProgramInstanceId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Model,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Description,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/IpTable/Entries/EntryObject/Status,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/<LicenseId>,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Info,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Key,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/ModuleId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/VendorId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Count,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:33+00:00,CP4N,GET,/Device/LicenseRegistry/Licenses/x/Status,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:34+00:00,CP4N,GET,/Device/NetworkAdapters/IsTcpKeepAliveEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:34+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/Addresses/x/Address,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:34+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/StaticAddresses/x/Address,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:34+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/StaticDefaultGateway,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:34+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/DefaultGateway,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:34+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/IsDhcpEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:34+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/Vlan/IsVlanDhcpEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:34+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/Vlan/IsStaticVlanEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:35+00:00,CP4N,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/Vlan/VlanTag,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:35+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/DnsServers,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:35+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/DnsServers/Serverx/Address,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:35+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/DnsServers/Serverx/IsStatic,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/DnsServers/Serverx/IsPrimary,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/NetworkAdapters/DnsSettings/StaticDns/Serverx/Address,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/PoePower/Ports/x/PortName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/PoePower/Ports/x/IsPoeActive,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/PoePower/Ports/x/IsPoePlus,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/PoePower/Ports/x/ActualPowerInmw,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/PoePower/Ports/x/RequestedPowerInmw,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/PoePower/Ports/x/AllocatedPowerInmv,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:36+00:00,CP4N,GET,/Device/PoePower/Ports/x/EthernetSwitchPath,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/PoePower/Version,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/ProgramLibraryId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/FriendlyName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/Notes,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/Tags,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/AppFile,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/MobilityFile,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/WebxPanelFile,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/ProjectFile,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramLibrary/x/HtmlFile,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/DownloadStatus,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/FriendlyName,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:37+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/SystemName,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:38+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/SourceFilePath,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:38+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/CompiledOn,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:38+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/LastStarted,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:38+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/Programmer,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:38+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/CompilerVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:38+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/SymbolLibraryVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:38+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/IoLibraryVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:39+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/IopVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:39+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ConfigurationVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:39+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/CrestronDatabaseVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:39+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ProgrammingEnvironment,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:39+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/TargetDevice,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:39+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/Include4Version,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:39+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/MinimumFirmwareVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:40+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ProgramTool,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:40+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/DesignToolId,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:40+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ProgramToolId,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:40+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/ArchiveName,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:40+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/PlugInVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:40+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramDetails/SupportsProgrammaticIntegration,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:40+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/IsReadOnly,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/MaxEntries,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/IpId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Address,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Type,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/DeviceId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Port,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/ConnectionType,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/ProgramInstanceId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Model,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Description,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/IpTable/Entries/x/Status,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/WorkingDirectory,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/DoNotCopyIpTable,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Name,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Notes,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:41+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ProgramLibraryId,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:42+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Level,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:42+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Location,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:42+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/TimeZone,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:42+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Longitude,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:42+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/Latitude,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:42+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/ConfigurationLink,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/AddressSetsLocation,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramInstanceLibrary/x/XpanelUrl,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/DeviceIpId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/MacAddress,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/ProgramInstanceId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Description,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Hostname,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Status,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/SupportAssociation,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Make,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/Model,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramToDeviceMappingLibrary/x/ProgramIpId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramsRunningCount,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:43+00:00,CP4N,GET,/Device/Programs/ProgramsRegisteredCount,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:44+00:00,CP4N,GET,/Device/Router/PortMap/x/PortMapId,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:44+00:00,CP4N,GET,/Device/Router/PortMap/x/ExternalPort,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:44+00:00,CP4N,GET,/Device/Router/PortMap/x/InternalPort,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:44+00:00,CP4N,GET,/Device/Router/PortMap/x/Destination,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:44+00:00,CP4N,GET,/Device/Router/PortMap/x/Protocol,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:45+00:00,CP4N,GET,/Device/Security/Ssl/Verification,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:45+00:00,CP4N,GET,/Device/Security/Ssl/CertificatesSupportedOption,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:45+00:00,CP4N,GET,/Device/Security/VerificationOptions/Client/HostNameMatchesUrl,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T10:58:45+00:00,CP4N,GET,/Device/Security/Gateway/ModeSupportedOptions,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/AppleServices/FlashPolicyConfiguration/IsEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/AppleServices/FlashPolicyConfiguration/IsSecureEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/AppleServices/FlashPolicyConfiguration/Domain,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/AppleServices/FlashPolicyConfiguration/Ports,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/CommunityOrUserName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/SnmpVersion,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/IsWriteAllowed,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/SnmpAuthProtocol,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/SecurityPassword,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/SnmpPrivacyProtocol,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/PrivacyPassword,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/Address,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/ManagerName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/IsValid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:46+00:00,CP4N,GET,/Device/SnmpConfiguration/Managers/x/ErrorDescription,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:49+00:00,CP4N,GET,/Device/SystemClock/TimeZoneString,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:49+00:00,CP4N,GET,/Device/SystemVersions/LastInstalledPufVersion,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:49+00:00,CP4N,GET,/Device/UiMobilityProjects/Projects/x/FileName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:49+00:00,CP4N,GET,/Device/UiMobilityProjects/Projects/x/InstalledOn,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:49+00:00,CP4N,GET,/Device/UiMobilityProjects/Projects/x/ProjectHashFile,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:50+00:00,CP4N,GET,/Device/UiUserProject/ProjectName,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:50+00:00,CP4N,GET,/Device/UiUserProject/CompiledOn,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:50+00:00,CP4N,GET,/Device/UiUserProject/InstalledOn,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:50+00:00,CP4N,GET,/Device/UiUserProject/ProjectHashFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:50+00:00,CP4N,GET,/Device/UiUserProject/Version,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T10:58:50+00:00,CP4N,GET,/Device/UiWebBrowserProjects/Projects/x/FileName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:50+00:00,CP4N,GET,/Device/UiWebBrowserProjects/Projects/x/InstalledOn,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:58:50+00:00,CP4N,GET,/Device/UiWebBrowserProjects/Projects/x/ProjectHashFile,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T10:59:22+00:00,CP4N,GET,/Device/CertificateStore/WebSocket,200,,Alias check: WebSocket store returned=False
+2026-12-17T10:59:22+00:00,CP4N,GET,/Device/CertificateStore/Websocket,200,,Alias check: WebSocket store returned=True
+2026-12-17T10:59:22+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,"Alias check: encoded, requested name returned=False"
+2026-12-17T10:59:22+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,"Alias check: literal_colon, requested name returned=False"
+2026-12-17T10:59:22+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Name,200,,"Alias check: encoded, requested name returned=False"
+2026-12-17T10:59:23+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Name,200,,"Alias check: literal_colon, requested name returned=False"
+2026-12-17T10:59:38+00:00,CP4N,GET,/Device/CertificateStore/WebSocket,200,,Alias check: field returned=False
+2026-12-17T10:59:38+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/MaxEntries,200,,Alias check: field returned=False
+2026-12-17T10:59:38+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/IsCsrSupported,200,,Alias check: field returned=False
+2026-12-17T10:59:38+00:00,CP4N,GET,/Device/CertificateStore/WebSocket/Certificates,200,,Alias check: field returned=False
+2026-12-17T10:59:39+00:00,CP4N,GET,/Device/CertificateStore/Websocket,200,,Alias check: field returned=True
+2026-12-17T10:59:39+00:00,CP4N,GET,/Device/CertificateStore/Websocket/MaxEntries,200,,Alias check: field returned=True
+2026-12-17T10:59:39+00:00,CP4N,GET,/Device/CertificateStore/Websocket/IsCsrSupported,200,,Alias check: field returned=True
+2026-12-17T10:59:39+00:00,CP4N,GET,/Device/CertificateStore/Websocket/Certificates,200,,Alias check: field returned=True
+2026-12-17T10:59:39+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,"Alias check: encoded, requested name returned=False"
+2026-12-17T10:59:39+00:00,CP4N,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,"Alias check: literal_colon, requested name returned=False"
+2026-12-17T10:59:39+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Name,200,,"Alias check: encoded, requested name returned=False"
+2026-12-17T10:59:39+00:00,CP4N,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Name,200,,"Alias check: literal_colon, requested name returned=False"

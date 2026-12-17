@@ -1,0 +1,634 @@
+utc,device,method,path,http_status,value,note
+2026-12-17T10:31:34+00:00,TS-1070,GET,/userlogin.html,200,,Login page
+2026-12-17T10:31:34+00:00,TS-1070,POST,/userlogin.html,200,,Login request
+2026-12-17T10:31:34+00:00,TS-1070,GET,/Device/DeviceInfo/Model,200,,Expected scalar field absent
+2026-12-17T10:31:34+00:00,TS-1070,GET,/Device/DeviceInfo/DeviceVersion,200,,Expected scalar field absent
+2026-12-17T10:31:34+00:00,TS-1070,GET,/Device/DeviceInfo/PufVersion,200,,Expected scalar field absent
+2026-12-17T10:31:34+00:00,TS-1070,GET,/Device/DeviceInfo/RebootReason,200,,Expected scalar field absent
+2026-12-17T10:31:34+00:00,TS-1070,GET,/logout,301,,Logout
+2026-12-17T10:32:29+00:00,TS-1070,GET,/userlogin.html,200,,Login page
+2026-12-17T10:32:29+00:00,TS-1070,POST,/userlogin.html,200,,Login
+2026-12-17T10:32:29+00:00,TS-1070,GET,/logout,301,,Logout
+2026-12-17T10:32:29+00:00,TS-1070,,,,,Logout: TimeoutError
+2026-12-17T10:51:02+00:00,TS-1070,,,,,TCP 22: OSError
+2026-12-17T10:51:04+00:00,TS-1070,,,,,TCP 443: ConnectionRefusedError
+2026-12-17T11:00:26+00:00,TS-1070,GET,/userlogin.html,200,,Login page
+2026-12-17T11:00:26+00:00,TS-1070,POST,/userlogin.html,200,,Login
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/DeviceInfo/Model,200,TS-1070,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/DeviceInfo/DeviceVersion,200,3.003.0029,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/DeviceInfo/PufVersion,200,3.003.0029.001,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/DeviceInfo/RebootReason,200,unknown,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/Ethernet/HostName,200,[redacted],
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/Display/Lcd/Brightness,200,85,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/Display/Audio/IsMuted,200,True,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/SnmpConfiguration/IsEnabled,200,True,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/SnmpConfiguration/IsTrapSupportEnabled,200,False,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/SnmpConfiguration/IsAllowAllManagersEnabled,200,False,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/SystemClock/Ntp/IsEnabled,200,True,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/Device/SystemClock/Sntp/IsEnabled,200,True,
+2026-12-17T11:00:26+00:00,TS-1070,GET,/logout,301,,Logout
+2026-12-17T11:04:21+00:00,TS-1070,GET,/Device/AutoUpdateMaster/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:21+00:00,TS-1070,GET,/Device/AutoUpdateMaster/IsCustomUrlEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:21+00:00,TS-1070,GET,/Device/AutoUpdateMaster/ManifestPath,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:22+00:00,TS-1070,GET,/Device/AutoUpdateMaster/IsAppUpdateEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:22+00:00,TS-1070,GET,/Device/AutoUpdateMaster/IsUpdateAvailable,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:22+00:00,TS-1070,GET,/Device/AutoUpdateMaster/AutoUpdateSchedule/DayOfWeek,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:22+00:00,TS-1070,GET,/Device/AutoUpdateMaster/AutoUpdateSchedule/TimeOfDay,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:22+00:00,TS-1070,GET,/Device/AutoUpdateMaster/AutoUpdateSchedule/CheckInterval,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:22+00:00,TS-1070,GET,/Device/AutoUpdateMaster/ServerCredentials/Username,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:22+00:00,TS-1070,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/AutoUpdateState,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:23+00:00,TS-1070,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/AutoUpdateStateId,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:23+00:00,TS-1070,GET,/Device/AutoUpdateMaster/AutoUpdateStatus/ManifestCheckStatus,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:23+00:00,TS-1070,GET,/Device/AutoUpdateMaster/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:23+00:00,TS-1070,GET,/Device/Bluetooth/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:23+00:00,TS-1070,GET,/Device/Bluetooth/BeaconingMode,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:23+00:00,TS-1070,GET,/Device/Bluetooth/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:23+00:00,TS-1070,GET,/Device/CertificateStore/StoresSupportedOptions,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:23+00:00,TS-1070,GET,/Device/CertificateStore/StoresSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:24+00:00,TS-1070,GET,/Device/CertificateStore/Root,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:24+00:00,TS-1070,GET,/Device/CertificateStore/Root/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:24+00:00,TS-1070,GET,/Device/CertificateStore/Root/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:24+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:24+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:24+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Uuid,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:25+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/StartDate,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:25+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Expiration,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:25+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsSipInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:25+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsIeee8021xInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:25+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsStreamInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:25+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsWebsocketInUse,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:25+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsSipInUse,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsIeee8021xInUse,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsStreamInUse,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsWebsocketInUse,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Machine,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Machine/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Machine/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:26+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/WebServer,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/Sip,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/Sip/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:27+00:00,TS-1070,GET,/Device/CertificateStore/Sip/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Stream,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Stream/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/MaxEntries,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:28+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/IsCsrSupported,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Client,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Client/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Client/Certificates/CertificateObject/Name,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Client/Certificates/CertificateObject/Uuid,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Client/Certificates/CertificateObject/StartDate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Client/Certificates/CertificateObject/Expiration,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Client/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Oscp/IsSupported,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CertificateStore/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:29+00:00,TS-1070,GET,/Device/CloudSettings/XioCloud/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:30+00:00,TS-1070,GET,/Device/CloudSettings/XioCloud/IsXioCloudClaimed,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:30+00:00,TS-1070,GET,/Device/CloudSettings/FusionCloud,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:30+00:00,TS-1070,GET,/Device/CloudSettings/FusionCloud/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:30+00:00,TS-1070,GET,/Device/CloudSettings/FusionCloud/Url,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:30+00:00,TS-1070,GET,/Device/CloudSettings/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:30+00:00,TS-1070,GET,/Device/DeviceCapabilities/IsConfigFileUploadSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:30+00:00,TS-1070,GET,/Device/DeviceCapabilities/IsLogFileUploadSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:31+00:00,TS-1070,GET,/Device/DeviceCapabilities/PortConfig/PortConfig,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:31+00:00,TS-1070,GET,/Device/DeviceCapabilities/PortConfig/NumberOfDmInputs,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:31+00:00,TS-1070,GET,/Device/DeviceCapabilities/PortConfig/NumberOfEthernetAdapters,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:31+00:00,TS-1070,GET,/Device/DeviceCapabilities/PortConfig/NumberOfHdmiInputs,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:31+00:00,TS-1070,GET,/Device/DeviceCapabilities/PortConfig/NumberOfHdmiOutputs,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:31+00:00,TS-1070,GET,/Device/DeviceCapabilities/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:32+00:00,TS-1070,GET,/Device/DeviceInfo/Model,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:32+00:00,TS-1070,GET,/Device/DeviceInfo/Category,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:32+00:00,TS-1070,GET,/Device/DeviceInfo/Manufacturer,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:32+00:00,TS-1070,GET,/Device/DeviceInfo/ModelId,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:32+00:00,TS-1070,GET,/Device/DeviceInfo/DeviceId,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:32+00:00,TS-1070,GET,/Device/DeviceInfo/SerialNumber,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:32+00:00,TS-1070,GET,/Device/DeviceInfo/Name,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:33+00:00,TS-1070,GET,/Device/DeviceInfo/DeviceVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:33+00:00,TS-1070,GET,/Device/DeviceInfo/PufVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:33+00:00,TS-1070,GET,/Device/DeviceInfo/BuildDate,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:33+00:00,TS-1070,GET,/Device/DeviceInfo/DeviceKey,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:33+00:00,TS-1070,GET,/Device/DeviceInfo/MacAddress,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:33+00:00,TS-1070,GET,/Device/DeviceInfo/RebootReason,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:33+00:00,TS-1070,GET,/Device/DeviceInfo/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:33+00:00,TS-1070,GET,/Device/DeviceOperations/UpgradeStatus,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:34+00:00,TS-1070,GET,/Device/DeviceOperations/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:34+00:00,TS-1070,GET,/Device/DeviceSpecific/LanguageSupport/LanguageList,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:34+00:00,TS-1070,GET,/Device/DeviceSpecific/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:34+00:00,TS-1070,GET,/Device/Display/Language,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:34+00:00,TS-1070,GET,/Device/Display/AreLedsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:34+00:00,TS-1070,GET,/Device/Display/KeyboardLanguage,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:34+00:00,TS-1070,GET,/Device/Display/IsLcdWakeByHardKeysEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:35+00:00,TS-1070,GET,/Device/Display/IsLocalSetupAccessEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:35+00:00,TS-1070,GET,/Device/Display/CurrentState,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:35+00:00,TS-1070,GET,/Device/Display/Lcd/Brightness,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:35+00:00,TS-1070,GET,/Device/Display/Lcd/StandbyTimeoutMinutes,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:35+00:00,TS-1070,GET,/Device/Display/Lcd/Presets/HighLevel,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:35+00:00,TS-1070,GET,/Device/Display/Lcd/Presets/MediumLevel,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:35+00:00,TS-1070,GET,/Device/Display/Lcd/Presets/LowLevel,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:35+00:00,TS-1070,GET,/Device/Display/Lcd/Presets/IsHighLevelActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:36+00:00,TS-1070,GET,/Device/Display/Lcd/Presets/IsMediumLevelActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:36+00:00,TS-1070,GET,/Device/Display/Lcd/Presets/IsLowLevelActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:36+00:00,TS-1070,GET,/Device/Display/Lcd/AutoBrightness/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:36+00:00,TS-1070,GET,/Device/Display/Lcd/AutoBrightness/ThresholdValue,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:36+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:36+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/Brightness,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:36+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/Presets/HighLevel,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:36+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/Presets/MediumLevel,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:37+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/Presets/LowLevel,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:37+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/Presets/IsHighLevelActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:37+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/Presets/IsMediumLevelActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:37+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/Presets/IsLowLevelActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:37+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/AutoBrightness/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:37+00:00,TS-1070,GET,/Device/Display/HardKeyBacklight/AutoBrightness/ThresholdValue,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:37+00:00,TS-1070,GET,/Device/Display/Audio/IsBeepEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:37+00:00,TS-1070,GET,/Device/Display/Audio/BeepVolume,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:38+00:00,TS-1070,GET,/Device/Display/Audio/IsMuted,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:38+00:00,TS-1070,GET,/Device/Display/Audio/Volume,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:38+00:00,TS-1070,GET,/Device/Display/Audio/IsMediaMuted,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:38+00:00,TS-1070,GET,/Device/Display/Audio/MediaVolume,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:38+00:00,TS-1070,GET,/Device/Display/ProjectDisplay/ProjectTypes,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:38+00:00,TS-1070,GET,/Device/Display/VirtualButtons/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:38+00:00,TS-1070,GET,/Device/Display/VirtualButtons/DisplayEdge,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:38+00:00,TS-1070,GET,/Device/Display/VirtualButtons/AutoHideTimeOutSeconds,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:39+00:00,TS-1070,GET,/Device/Display/VirtualButtons/IsShowOnWakeEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:39+00:00,TS-1070,GET,/Device/Display/VirtualButtons/IsShowDuringStandbyEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:39+00:00,TS-1070,GET,/Device/Display/VirtualButtons/IsMinBrightnessEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:39+00:00,TS-1070,GET,/Device/Display/VirtualButtons/Theme,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:39+00:00,TS-1070,GET,/Device/Display/VirtualButtons/Buttons/x/Value,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:39+00:00,TS-1070,GET,/Device/Display/VirtualButtons/Buttons/x/Name,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:39+00:00,TS-1070,GET,/Device/Display/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:40+00:00,TS-1070,GET,/Device/Ethernet/AutoNegotiationEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:40+00:00,TS-1070,GET,/Device/Ethernet/IsIcmpPingEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:40+00:00,TS-1070,GET,/Device/Ethernet/HostName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:40+00:00,TS-1070,GET,/Device/Ethernet/DomainName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:40+00:00,TS-1070,GET,/Device/Ethernet/IsSshEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:40+00:00,TS-1070,GET,/Device/Ethernet/IgmpVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:40+00:00,TS-1070,GET,/Device/Ethernet/Adapters,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:41+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/Type,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:41+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/Name,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:41+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/InternalName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:41+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/MacAddress,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:41+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/AddressSchema,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:41+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IsAdapterEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:42+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/LinkStatus,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:42+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/Addresses,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:42+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/Addresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:42+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/Addresses/x/SubnetMask,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:42+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/StaticAddresses,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:42+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/StaticAddresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:42+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/StaticAddresses/x/SubnetMask,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:42+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/StaticDefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:43+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/DefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:43+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/DnsServers,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:43+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/StaticDns,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:43+00:00,TS-1070,GET,/Device/Ethernet/Adapters/x/IPv4/IsDhcpEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:43+00:00,TS-1070,GET,/Device/Ethernet/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:43+00:00,TS-1070,GET,/Device/FilePaths/Edid/Input0,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:43+00:00,TS-1070,GET,/Device/FilePaths/Edid/Input1,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:43+00:00,TS-1070,GET,/Device/FilePaths/Certificate/Root,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:44+00:00,TS-1070,GET,/Device/FilePaths/Certificate/Intermediate,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:44+00:00,TS-1070,GET,/Device/FilePaths/Certificate/Machine,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:44+00:00,TS-1070,GET,/Device/FilePaths/Certificate/Webserver,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:44+00:00,TS-1070,GET,/Device/FilePaths/Project/Html5,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:44+00:00,TS-1070,GET,/Device/FilePaths/Project/UserProject,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:44+00:00,TS-1070,GET,/Device/FilePaths/Firmware/FirmwareFile,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:44+00:00,TS-1070,GET,/Device/FilePaths/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:45+00:00,TS-1070,GET,/Device/Ieee8021x/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:45+00:00,TS-1070,GET,/Device/Ieee8021x/AuthenticationMethod,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:45+00:00,TS-1070,GET,/Device/Ieee8021x/Domain,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:45+00:00,TS-1070,GET,/Device/Ieee8021x/IsServerValidationEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:45+00:00,TS-1070,GET,/Device/Ieee8021x/MachineCertificateName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:45+00:00,TS-1070,GET,/Device/Ieee8021x/UserName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:45+00:00,TS-1070,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:46+00:00,TS-1070,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Name,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:46+00:00,TS-1070,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Trusted,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:46+00:00,TS-1070,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Uuid,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:46+00:00,TS-1070,GET,/Device/Ieee8021x/Oscp/IsSupported,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:46+00:00,TS-1070,GET,/Device/Ieee8021x/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:46+00:00,TS-1070,GET,/Device/IpTable/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:46+00:00,TS-1070,GET,/Device/IpTable/EncyrptConnection,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Username,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/IsReadOnly,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/EntriesCurrentKey,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/IpId,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Address,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Type,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/DeviceId,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Port,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/ConnectionType,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/ProgramInstanceId,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/ModelName,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Description,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Status,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTable/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTableV2/MaxEntries,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:47+00:00,TS-1070,GET,/Device/IpTableV2/EncyrptConnection,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Username,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/IsReadOnly,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/EntriesCurrentKeyList,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Entries,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/IpId,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/Address,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/Port,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/ProgramInstanceId,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/ModelName,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/Description,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/Status,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/IpTableV2/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:48+00:00,TS-1070,GET,/Device/Localization/Language,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:49+00:00,TS-1070,GET,/Device/Localization/LanguageOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:49+00:00,TS-1070,GET,/Device/Localization/LanguageOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:49+00:00,TS-1070,GET,/Device/Localization/CountryCode,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:49+00:00,TS-1070,GET,/Device/Localization/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:49+00:00,TS-1070,GET,/Device/Logging/ErrStatus/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:49+00:00,TS-1070,GET,/Device/Logging/ErrStatus/ErrorLogLevelStatus/LogLevel,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:49+00:00,TS-1070,GET,/Device/Logging/ErrStatus/ErrorLogLevelStatus/SupportedLogLevels,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:49+00:00,TS-1070,GET,/Device/Logging/ErrStatus/ErrorSysLevelStatus/LogLevel,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:50+00:00,TS-1070,GET,/Device/Logging/ErrStatus/ErrorSysLevelStatus/SupportedLogLevels,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:50+00:00,TS-1070,GET,/Device/RemoteWebConnection/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:50+00:00,TS-1070,GET,/Device/NetworkAdapters/IsIcmpPingEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:50+00:00,TS-1070,GET,/Device/NetworkAdapters/HostName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:50+00:00,TS-1070,GET,/Device/NetworkAdapters/IgmpVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:50+00:00,TS-1070,GET,/Device/NetworkAdapters/AddressSchema,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:50+00:00,TS-1070,GET,/Device/NetworkAdapters/IPv6/IsSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:50+00:00,TS-1070,GET,/Device/NetworkAdapters/IPv6/IsIcmpPingEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:51+00:00,TS-1070,GET,/Device/NetworkAdapters/IPv6/IsMulticastProxyEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:51+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:51+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/DomainName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:51+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IsAdapterReadOnly,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:51+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/Name,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:51+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/MacAddress,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:51+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/AddressSchema,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:52+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IsAdapterEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:52+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IsAutoNegotiationEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:52+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/AutoNegotiation,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:52+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IsActive,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:52+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/LinkStatus,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:52+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/Addresses,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:52+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/Addresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:53+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/Addresses/x/SubnetMask,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:53+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/StaticAddresses,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:53+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/StaticAddresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:53+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/StaticAddresses/x/SubnetMask,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:53+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/StaticDefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:53+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/DefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:53+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv4/IsDhcpEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:54+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/Addresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:54+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/Addresses/x/Type,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:54+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/StaticAddresses/x/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:54+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/StaticDefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:54+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/DefaultGateway,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:54+00:00,TS-1070,GET,/Device/NetworkAdapters/Adapters/AdaptersObject/IPv6/IsDhcpEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:54+00:00,TS-1070,GET,/Device/NetworkAdapters/DnsSettings/IPv4/DnsServers,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:55+00:00,TS-1070,GET,/Device/NetworkAdapters/DnsSettings/IPv4/StaticDns,200,,Catalog audit: Field returned (list)
+2026-12-17T11:04:55+00:00,TS-1070,GET,/Device/NetworkAdapters/DnsSettings/DnsServers,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:55+00:00,TS-1070,GET,/Device/NetworkAdapters/DnsSettings/DnsServers/Serverx/Address,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:55+00:00,TS-1070,GET,/Device/NetworkAdapters/DnsSettings/StaticDns,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:04:55+00:00,TS-1070,GET,/Device/NetworkAdapters/DnsSettings/StaticDns/Serverx/Address,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:55+00:00,TS-1070,GET,/Device/NetworkAdapters/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:55+00:00,TS-1070,GET,/Device/ProximitySensor/IsWakeOnProximityEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:56+00:00,TS-1070,GET,/Device/ProximitySensor/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:56+00:00,TS-1070,GET,/Device/Proxy/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:56+00:00,TS-1070,GET,/Device/Proxy/IsExcludeLocalEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:56+00:00,TS-1070,GET,/Device/Proxy/HttpSettings/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:56+00:00,TS-1070,GET,/Device/Proxy/HttpSettings/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:56+00:00,TS-1070,GET,/Device/Proxy/HttpSettings/Port,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:56+00:00,TS-1070,GET,/Device/Proxy/HttpSettings/Username,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:57+00:00,TS-1070,GET,/Device/Proxy/HttpSettings/Password,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:57+00:00,TS-1070,GET,/Device/Proxy/HttpsSettings/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:57+00:00,TS-1070,GET,/Device/Proxy/HttpsSettings/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:57+00:00,TS-1070,GET,/Device/Proxy/HttpsSettings/Port,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:57+00:00,TS-1070,GET,/Device/Proxy/HttpsSettings/Username,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:57+00:00,TS-1070,GET,/Device/Proxy/HttpsSettings/Password,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:57+00:00,TS-1070,GET,/Device/Proxy/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:57+00:00,TS-1070,GET,/Device/RemoteAccessControl/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/RemoteAccessControl/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/RemoteWebConnection/ConnectionRetryTimeInMins,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/RemoteWebAddress,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/ModelName,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/Username,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/Password,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/PairedStatus,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/ScreenSaver/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/ScreenSaver/Is24HrClockEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/ScreenSaver/Brightness,200,,Catalog audit: Field returned (int)
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/ScreenSaver/DateFormat,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:58+00:00,TS-1070,GET,/Device/ScreenSaver/DateFormatOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:59+00:00,TS-1070,GET,/Device/ScreenSaver/DateFormatOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:59+00:00,TS-1070,GET,/Device/ScreenSaver/ColorSettings/TextColor,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:59+00:00,TS-1070,GET,/Device/ScreenSaver/ColorSettings/TextOutlineColor,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:59+00:00,TS-1070,GET,/Device/ScreenSaver/TextSettings/TextFontFace,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:04:59+00:00,TS-1070,GET,/Device/ScreenSaver/TextSettings/HeaderTextLine1,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:59+00:00,TS-1070,GET,/Device/ScreenSaver/TextSettings/HeaderTextLine2,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:59+00:00,TS-1070,GET,/Device/ScreenSaver/TextSettings/HeaderTextJustification,200,,Catalog audit: Field returned (str)
+2026-12-17T11:04:59+00:00,TS-1070,GET,/Device/ScreenSaver/TextSettings/HeaderTextBidirectional,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:00+00:00,TS-1070,GET,/Device/ScreenSaver/TemperatureSettings/TemperatureScale,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:00+00:00,TS-1070,GET,/Device/ScreenSaver/TemperatureSettings/IsIndoorTemperatureEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:00+00:00,TS-1070,GET,/Device/ScreenSaver/TemperatureSettings/IsOutdoorTemperatureEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:00+00:00,TS-1070,GET,/Device/ScreenSaver/GeneralSettings/LogoUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:00+00:00,TS-1070,GET,/Device/ScreenSaver/GeneralSettings/BackgroundImageUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:00+00:00,TS-1070,GET,/Device/ScreenSaver/GeneralSettings/VideoUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:00+00:00,TS-1070,GET,/Device/ScreenSaver/GeneralSettings/LogoSettings,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:01+00:00,TS-1070,GET,/Device/ScreenSaver/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:01+00:00,TS-1070,GET,/Device/Security/IsCsrSupported,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:01+00:00,TS-1070,GET,/Device/Security/IsCsrAvailable,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:01+00:00,TS-1070,GET,/Device/Security/CsrMatchesCert,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:01+00:00,TS-1070,GET,/Device/Security/Ssl/Mode,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:01+00:00,TS-1070,GET,/Device/Security/Ssl/Tls,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:01+00:00,TS-1070,GET,/Device/Security/Ssl/ModeSupportedOptions,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:01+00:00,TS-1070,GET,/Device/Security/Ssl/ModeSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:02+00:00,TS-1070,GET,/Device/Security/Ssl/TlsSupportedOptions,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:02+00:00,TS-1070,GET,/Device/Security/Ssl/TlsSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:02+00:00,TS-1070,GET,/Device/Security/Ssl/CertificatesSupportedOption,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:02+00:00,TS-1070,GET,/Device/Security/Ssl/CertificatesSupportedVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:02+00:00,TS-1070,GET,/Device/Security/VerificationOptions/Client/TrustServerCertificate,200,,Catalog audit: Field returned (int)
+2026-12-17T11:05:02+00:00,TS-1070,GET,/Device/Security/VerificationOptions/Client/HostNameMatchesUrl,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:03+00:00,TS-1070,GET,/Device/Security/VerificationOptions/Client/ServerAuthenticationEnabled,200,,Catalog audit: Field returned (int)
+2026-12-17T11:05:03+00:00,TS-1070,GET,/Device/Security/VerificationOptions/ServerCertificate/ServerAuthenticationEnabled,200,,Catalog audit: Field returned (int)
+2026-12-17T11:05:03+00:00,TS-1070,GET,/Device/Security/VerificationOptions/TrustedCertificate/CASigned,200,,Catalog audit: Field returned (int)
+2026-12-17T11:05:03+00:00,TS-1070,GET,/Device/Security/VerificationOptions/TrustedCertificate/TrustedAuthoritySigned,200,,Catalog audit: Field returned (int)
+2026-12-17T11:05:03+00:00,TS-1070,GET,/Device/Security/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:03+00:00,TS-1070,GET,/Device/SnmpConfiguration/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:03+00:00,TS-1070,GET,/Device/SnmpConfiguration/IsTrapSupportEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:03+00:00,TS-1070,GET,/Device/SnmpConfiguration/IsAllowAllManagersEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:04+00:00,TS-1070,GET,/Device/SnmpConfiguration/SnmpAuthProtocolsOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:04+00:00,TS-1070,GET,/Device/SnmpConfiguration/SnmpAuthProtocolsOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:04+00:00,TS-1070,GET,/Device/SnmpConfiguration/SnmpPrivacyProtocolsOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:04+00:00,TS-1070,GET,/Device/SnmpConfiguration/SnmpPrivacyProtocolsOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:04+00:00,TS-1070,GET,/Device/SnmpConfiguration/SupportedAuthProtocols,200,,Catalog audit: Field returned (list)
+2026-12-17T11:05:04+00:00,TS-1070,GET,/Device/SnmpConfiguration/SupportedPrivacyProtocols,200,,Catalog audit: Field returned (list)
+2026-12-17T11:05:04+00:00,TS-1070,GET,/Device/SnmpConfiguration/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:06+00:00,TS-1070,GET,/Device/SystemClock/Sntp/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:07+00:00,TS-1070,GET,/Device/SystemClock/Sntp/SntpServer,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:08+00:00,TS-1070,GET,/Device/SystemClock/Ntp/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:09+00:00,TS-1070,GET,/Device/SystemClock/Ntp/ServersCurrentKeyList,200,,Catalog audit: Field returned (list)
+2026-12-17T11:05:10+00:00,TS-1070,GET,/Device/SystemClock/Ntp/Servers,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:05:13+00:00,TS-1070,GET,/Device/SystemClock/Ntp/Servers/ServersEntry/Address,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:14+00:00,TS-1070,GET,/Device/SystemClock/Ntp/Servers/ServersEntry/Port,200,,Catalog audit: Field returned (int)
+2026-12-17T11:05:15+00:00,TS-1070,GET,/Device/SystemClock/Ntp/Servers/ServersEntry/AuthMethod,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:16+00:00,TS-1070,GET,/Device/SystemClock/Ntp/Servers/ServersEntry/AuthKeyId,200,,Catalog audit: Field returned (int)
+2026-12-17T11:05:17+00:00,TS-1070,GET,/Device/SystemClock/CurrentTime,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:18+00:00,TS-1070,GET,/Device/SystemClock/CurrentTimeWithOffset,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:20+00:00,TS-1070,GET,/Device/SystemClock/DaylightSavingsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:21+00:00,TS-1070,GET,/Device/SystemClock/TimeZone,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:22+00:00,TS-1070,GET,/Device/SystemClock/TimeZoneOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:23+00:00,TS-1070,GET,/Device/SystemClock/TimeZoneOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:24+00:00,TS-1070,GET,/Device/SystemClock/SyncStatus,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:25+00:00,TS-1070,GET,/Device/SystemClock/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:26+00:00,TS-1070,GET,/Device/SystemVersions/Components,200,,Catalog audit: Field returned (list)
+2026-12-17T11:05:26+00:00,TS-1070,GET,/Device/SystemVersions/Components/Name,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:05:26+00:00,TS-1070,GET,/Device/SystemVersions/Components/Version,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:05:26+00:00,TS-1070,GET,/Device/SystemVersions/Components/Category,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:05:26+00:00,TS-1070,GET,/Device/SystemVersions/Components/SubComponents,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:05:26+00:00,TS-1070,GET,/Device/SystemVersions/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:26+00:00,TS-1070,GET,/Device/ThirdPartyApplications/Mode,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:27+00:00,TS-1070,GET,/Device/ThirdPartyApplications/ModeOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:27+00:00,TS-1070,GET,/Device/ThirdPartyApplications/ModeOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:27+00:00,TS-1070,GET,/Device/ThirdPartyApplications/IsApplicationAutoUpdateEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:27+00:00,TS-1070,GET,/Device/ThirdPartyApplications/ApplicationUpdateStatus,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:27+00:00,TS-1070,GET,/Device/ThirdPartyApplications/ApplicationsSupportingUpdate,200,,Catalog audit: Field returned (list)
+2026-12-17T11:05:27+00:00,TS-1070,GET,/Device/ThirdPartyApplications/ApplicationsModeSupported,200,,Catalog audit: Field returned (list)
+2026-12-17T11:05:27+00:00,TS-1070,GET,/Device/ThirdPartyApplications/DefaultLayout,200,,Catalog audit: Field returned (list)
+2026-12-17T11:05:27+00:00,TS-1070,GET,/Device/ThirdPartyApplications/Settings/PageFlip,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:28+00:00,TS-1070,GET,/Device/ThirdPartyApplications/Settings/TimeoutMode,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:28+00:00,TS-1070,GET,/Device/ThirdPartyApplications/Settings/TimeoutInMinutes,200,,Catalog audit: Field returned (int)
+2026-12-17T11:05:28+00:00,TS-1070,GET,/Device/ThirdPartyApplications/AppSpace/ServerUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:28+00:00,TS-1070,GET,/Device/ThirdPartyApplications/DoorTablet/ServerUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:28+00:00,TS-1070,GET,/Device/ThirdPartyApplications/Ems/ServerUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:28+00:00,TS-1070,GET,/Device/ThirdPartyApplications/Korbyt/ServerUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:28+00:00,TS-1070,GET,/Device/ThirdPartyApplications/SharingCloud/ServerUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:28+00:00,TS-1070,GET,/Device/ThirdPartyApplications/CrestronGeneralWeb/ServerUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:29+00:00,TS-1070,GET,/Device/ThirdPartyApplications/PepperDashConnect/ServerUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:29+00:00,TS-1070,GET,/Device/ThirdPartyApplications/KardhamDigitalBuilding/ServerUrl,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:29+00:00,TS-1070,GET,/Device/ThirdPartyApplications/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:29+00:00,TS-1070,GET,/Device/TimeOptions/DateFormat,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:29+00:00,TS-1070,GET,/Device/TimeOptions/DateFormatOptionsName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:29+00:00,TS-1070,GET,/Device/TimeOptions/DateFormatOptionsVersion,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:29+00:00,TS-1070,GET,/Device/TimeOptions/TimeFormat,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:29+00:00,TS-1070,GET,/Device/TimeOptions/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:30+00:00,TS-1070,GET,/Device/UiUserProject/ProjectName,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:30+00:00,TS-1070,GET,/Device/UiUserProject/CompiledOn,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:30+00:00,TS-1070,GET,/Device/UiUserProject/ProjectHashFile,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:30+00:00,TS-1070,GET,/Device/UiUserProject/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:30+00:00,TS-1070,GET,/Device/UsbAccessories/Accessories/x/IsCrestronAccessoryConnected,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:30+00:00,TS-1070,GET,/Device/UsbAccessories/Accessories/x/AccesoryType,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:31+00:00,TS-1070,GET,/Device/UsbAccessories/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:31+00:00,TS-1070,GET,/Device/UsbSchedulingPanelAccessory/IsCrestronAccessoryConnected,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:31+00:00,TS-1070,GET,/Device/UsbSchedulingPanelAccessory/AccessoryType,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:31+00:00,TS-1070,GET,/Device/UsbSchedulingPanelAccessory/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:31+00:00,TS-1070,GET,/Device/UserInterfaceConfig/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:31+00:00,TS-1070,GET,/Device/WiFi/IsEnabled,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:31+00:00,TS-1070,GET,/Device/WiFi/WiFiMode,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:31+00:00,TS-1070,GET,/Device/WiFi/ShareApInfoToConnectedDevice,200,,Catalog audit: Field returned (bool)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/PreferredAccessPoint,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/ActiveAccessPoint,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPointsCurrentKeyList,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints,200,,Catalog audit: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/Identity,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/AnonymousIdentity,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/WirelessNetworkPassword,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/EncryptionType,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/EAPMethod,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/CACertificate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/UserCertificate,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/Phase2Authentication,,,Catalog audit: Template unresolved; collection read: Field returned (dict)
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/AccessPointName,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:32+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/FrequencyBand,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:33+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/Channel,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:33+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/SignalStrength,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:33+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/EncryptionType,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:33+00:00,TS-1070,GET,/Device/WiFi/DiscoveredAccessPoints,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:33+00:00,TS-1070,GET,/Device/WiFi/DiscoveredAccessPoints/x/EncryptionType,,,Catalog audit: Template unresolved; collection read: JSON omitted the requested field
+2026-12-17T11:05:33+00:00,TS-1070,GET,/Device/WiFi/AirMedia,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:33+00:00,TS-1070,GET,/Device/WiFi/AirMedia/ClientConnectivityType,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:33+00:00,TS-1070,GET,/Device/WiFi/AirMedia/IsWapModeEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:34+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:34+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Ssid,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:34+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/ActiveSsid,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:34+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/PskKey,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:34+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/DhcpSubnetIp,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:34+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/DhcpSubnetLength,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:34+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/WifiFrequencyBand,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:35+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Security,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:35+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Channel2Dot4GHz,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:35+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Channel5GHz,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:35+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Supported2Dot4GHzChannels,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:35+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Supported5GHzChannels,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:35+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/SignalStrength2Dot4GHz,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:35+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/SignalStrength5GHz,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:35+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/AutoLaunchAirMediaLandingPageIsEnabled,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:36+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/RemoteMac,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:36+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/RemoteIpAddress,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:36+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/RemoteDeviceName,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:36+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/RtspPort,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:36+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/LocalWifiIpAddress,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:36+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnDisconnect/RemoteMac,200,,Catalog audit: JSON omitted the requested field
+2026-12-17T11:05:36+00:00,TS-1070,GET,/Device/WiFi/Version,200,,Catalog audit: Field returned (str)
+2026-12-17T11:05:44+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:44+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Uuid,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:44+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/StartDate,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:44+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Expiration,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:44+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsSipInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsIeee8021xInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsStreamInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/IsWebsocketInUse,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsSipInUse,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsIeee8021xInUse,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsStreamInUse,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Intermediate/Certificates/CertificateObject/IsWebsocketInUse,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:45+00:00,TS-1070,GET,/Device/CertificateStore/Machine/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/WebServer/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/Sip/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/Stream/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:46+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/MaxEntries,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/IsCsrSupported,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/Client/Certificates/CertificateObject/Name,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/Client/Certificates/CertificateObject/Uuid,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/Client/Certificates/CertificateObject/StartDate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/Client/Certificates/CertificateObject/Expiration,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:47+00:00,TS-1070,GET,/Device/CertificateStore/Oscp/IsSupported,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:48+00:00,TS-1070,GET,/Device/DeviceInfo/DeviceKey,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:48+00:00,TS-1070,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Name,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:48+00:00,TS-1070,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Trusted,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:48+00:00,TS-1070,GET,/Device/Ieee8021x/TrustedCertifyingAuthorities/Certificates/x/Uuid,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:48+00:00,TS-1070,GET,/Device/Ieee8021x/Oscp/IsSupported,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/EncyrptConnection,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/EntriesCurrentKey,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/IpId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Address,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Type,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/DeviceId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Port,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/ConnectionType,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/ProgramInstanceId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/ModelName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Description,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTable/Entries/EntryObject/Status,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTableV2/EncyrptConnection,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/IpId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/Address,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/Port,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/ProgramInstanceId,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/ModelName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/Description,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:49+00:00,TS-1070,GET,/Device/IpTableV2/Entries/EntryObject/Status,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:50+00:00,TS-1070,GET,/Device/NetworkAdapters/DnsSettings/DnsServers/Serverx/Address,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:50+00:00,TS-1070,GET,/Device/NetworkAdapters/DnsSettings/StaticDns/Serverx/Address,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:50+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/RemoteWebAddress,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:50+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/ModelName,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:50+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/Username,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:50+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/Password,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:50+00:00,TS-1070,GET,/Device/RemoteWebConnection/RemoteDevices/x/PairedStatus,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:51+00:00,TS-1070,GET,/Device/ScreenSaver/TextSettings/TextFontFace,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:51+00:00,TS-1070,GET,/Device/Security/Ssl/CertificatesSupportedOption,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:51+00:00,TS-1070,GET,/Device/Security/VerificationOptions/Client/HostNameMatchesUrl,200,,Catalog recheck: Field available through parent GET only
+2026-12-17T11:05:51+00:00,TS-1070,GET,/Device/UiUserProject/ProjectHashFile,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/UsbAccessories/Accessories/x/AccesoryType,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPointsCurrentKeyList,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/Identity,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/AnonymousIdentity,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/WirelessNetworkPassword,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/EncryptionType,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/EAPMethod,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/CACertificate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/UserCertificate,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/AccessPoints/x/Phase2Authentication,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/AccessPointName,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/FrequencyBand,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/Channel,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:52+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/SignalStrength,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:53+00:00,TS-1070,GET,/Device/WiFi/ActiveAcessPointDetails/EncryptionType,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:53+00:00,TS-1070,GET,/Device/WiFi/DiscoveredAccessPoints,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:53+00:00,TS-1070,GET,/Device/WiFi/DiscoveredAccessPoints/x/EncryptionType,,,Catalog recheck: Template unresolved after checking parent objects
+2026-12-17T11:05:53+00:00,TS-1070,GET,/Device/WiFi/AirMedia,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:53+00:00,TS-1070,GET,/Device/WiFi/AirMedia/ClientConnectivityType,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:53+00:00,TS-1070,GET,/Device/WiFi/AirMedia/IsWapModeEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:53+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:54+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Ssid,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:54+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/ActiveSsid,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:54+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/PskKey,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:54+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/DhcpSubnetIp,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:54+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/DhcpSubnetLength,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:54+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/WifiFrequencyBand,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:54+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Security,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:55+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Channel2Dot4GHz,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:55+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Channel5GHz,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:55+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Supported2Dot4GHzChannels,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:55+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/Supported5GHzChannels,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:55+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/SignalStrength2Dot4GHz,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:55+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/SignalStrength5GHz,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:55+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WirelessAccessPointSettings/AutoLaunchAirMediaLandingPageIsEnabled,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:56+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/RemoteMac,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:56+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/RemoteIpAddress,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:56+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/RemoteDeviceName,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:56+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/RtspPort,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:56+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnConnect/LocalWifiIpAddress,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:05:56+00:00,TS-1070,GET,/Device/WiFi/AirMedia/WifiDirect/OnDisconnect/RemoteMac,200,,Catalog recheck: Direct and parent responses omitted the requested field
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket,200,,Alias check: field returned=False
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/MaxEntries,200,,Alias check: field returned=False
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/IsCsrSupported,200,,Alias check: field returned=False
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/WebSocket/Certificates,200,,Alias check: field returned=False
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/Websocket,200,,Alias check: field returned=True
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/Websocket/MaxEntries,200,,Alias check: field returned=True
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/Websocket/IsCsrSupported,200,,Alias check: field returned=True
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/Websocket/Certificates,200,,Alias check: field returned=True
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,"Alias check: encoded, requested name returned=False"
+2026-12-17T11:06:26+00:00,TS-1070,GET,/Device/CertificateStore/Root/Certificates/CertificateObject/Name,200,,"Alias check: literal_colon, requested name returned=False"
